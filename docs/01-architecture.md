@@ -1,9 +1,4 @@
 
----
-
-## `docs/01-architecture.md`
-
-```markdown
 # Architecture
 
 A five-node state machine managed by LangGraph. Every node reads from and writes to a shared typed state dictionary (`AgentState` in `app/state.py`).

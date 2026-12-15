@@ -1,9 +1,4 @@
 
----
-
-## `docs/00-overview.md`
-
-```markdown
 # Overview
 
 A local, deterministic-first agentic workflow for procurement spend analysis, built with **LangGraph + Ollama (Qwen2.5:3B)**.
