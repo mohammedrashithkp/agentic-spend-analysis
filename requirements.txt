@@ -1,0 +1,7 @@
+langgraph
+langchain-ollama
+langchain-google-genai
+pandas
+pydantic
+python-dotenv
+scikit-learn

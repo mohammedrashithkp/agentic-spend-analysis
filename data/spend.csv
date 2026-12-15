@@ -1,0 +1,241 @@
+invoice_id,supplier,category,quantity,unit_price,amount,site,contract_flag
+1001,TekNova,IT HARDWARE,9,52098,468882,Mumbai,True
+1002,AdReach,Marketing,19,35651,677369,Mumbai,False
+1003,SkyLink Travel,Travel,17,13863,235671,Delhi,False
+1004,Brandly,Marketing,8,37439,299512,Mumbai,True
+1005,FlyDeal,Travel,14,9574,134036,Delhi,True
+1006,Apex Advisory,Consulting,3,149595,448785,Bangalore,False
+1007,Brandly,Marketing,2,55823,111646,Mumbai,True
+1008,CleanCo,Facilities,18,6303,113454,Bangalore,True
+1009,AdReach,Marketing,3,11003,33009,Bangalore,True
+1010,TekNova,IT HARDWARE,4,69823,279292,Bangalore,True
+1011,GoTrip,Travel,12,7432,89184,Mumbai,True
+1012,PixelWorks,Marketing,6,43005,258030,Delhi,True
+1013,FixItPro,Facilities,9,11985,107865,Delhi,True
+1014,Apex Advisory,Consulting,8,265430,2123440,Bangalore,False
+1015,FixItPro,Facilities,3,4956,14868,Bangalore,True
+1016,FlyDeal,Travel,16,10482,167712,Kolkata,True
+1017,GoTrip,Travel,5,8040,40200,Bangalore,True
+1018,Brandly,Marketing,19,34175,649325,Delhi,True
+1019,Brandly,Marketing,3,57530,172590,Mumbai,False
+1020,FlyDeal,Travel,6,16977,101862,Mumbai,True
+1021,FixItPro,Facilities,20,9168,183360,Mumbai,True
+1022,CoreTech,IT HARDWARE,18,54973,989514,Bangalore,True
+1023,BitWare,IT HARDWARE,14,40730,570220,Bangalore,True
+1024,AdReach,Marketing,17,14973,254541,Bangalore,True
+1025,PixelWorks,Marketing,7,18016,126112,Delhi,True
+1026,PixelWorks,Marketing,1,47252,47252,Mumbai,True
+1027,BitWare,IT HARDWARE,10,51385,513850,Mumbai,False
+1028,CoreTech,IT HARDWARE,16,29071,465136,Delhi,True
+1029,FlyDeal,Travel,16,13007,208112,Kolkata,True
+1030,FlyDeal,Travel,7,15680,109760,Bangalore,True
+1031,SafeGuard,Facilities,15,3482,52230,Mumbai,True
+1032,Apex Advisory,Consulting,19,195207,3708933,Delhi,True
+1033,TekNova,IT HARDWARE,2,50007,100014,Mumbai,False
+1034,Apex Advisory,Consulting,17,112391,1910647,Kolkata,True
+1035,FlyDeal,Travel,5,15851,79255,Kolkata,True
+1036,GoTrip,Travel,14,7119,99666,Kolkata,False
+1037,BrightPath,Consulting,14,172427,2413978,Mumbai,True
+1038,TekNova,IT HARDWARE,13,64473,838149,Mumbai,True
+1039,SkyLink Travel,Travel,7,12786,89502,Kolkata,True
+1040,GoTrip,Travel,15,8092,121380,Mumbai,True
+1041,SafeGuard,Facilities,4,2328,9312,Mumbai,True
+1042,TekNova,IT HARDWARE,6,73269,439614,Delhi,True
+1043,CleanCo,Facilities,6,7709,46254,Kolkata,False
+1044,BrightPath,Consulting,10,160888,1608880,Kolkata,True
+1045,SkyLink Travel,Travel,10,7566,75660,Mumbai,True
+1046,Apex Advisory,Consulting,2,203138,406276,Delhi,True
+1047,CoreTech,IT HARDWARE,3,44356,133068,Mumbai,False
+1048,GoTrip,Travel,4,13333,53332,Mumbai,True
+1049,AdReach,Marketing,14,51081,715134,Bangalore,True
+1050,Apex Advisory,Consulting,11,112570,1238270,Delhi,True
+1051,BrightPath,Consulting,11,293536,3228896,Mumbai,True
+1052,BitWare,IT HARDWARE,20,33104,662080,Delhi,False
+1053,Brandly,Marketing,5,30872,154360,Delhi,True
+1054,BrightPath,Consulting,6,164867,989202,Bangalore,True
+1055,PixelWorks,Marketing,17,8512,144704,Bangalore,True
+1056,TekNova,IT HARDWARE,9,35129,316161,Delhi,True
+1057,BrightPath,Consulting,20,105215,2104300,Delhi,True
+1058,StratEdge,Consulting,16,115829,1853264,Mumbai,True
+1059,CoreTech,IT HARDWARE,14,56265,787710,Bangalore,False
+1060,FlyDeal,Travel,9,6647,59823,Kolkata,True
+1061,AdReach,Marketing,4,12931,51724,Delhi,True
+1062,AdReach,Marketing,12,46175,554100,Kolkata,True
+1063,SkyLink Travel,Travel,10,9974,99740,Mumbai,True
+1064,Apex Advisory,Consulting,8,224832,1798656,Kolkata,False
+1065,PixelWorks,Marketing,5,23514,117570,Delhi,True
+1066,CleanCo,Facilities,6,6942,41652,Kolkata,True
+1067,GoTrip,Travel,6,16900,101400,Kolkata,True
+1068,BitWare,IT HARDWARE,8,46158,369264,Kolkata,True
+1069,BrightPath,Consulting,8,108438,867504,Delhi,False
+1070,FixItPro,Facilities,9,2637,23733,Bangalore,True
+1071,StratEdge,Consulting,17,154773,2631141,Bangalore,True
+1072,TekNova,IT HARDWARE,9,43405,390645,Bangalore,True
+1073,TekNova,IT HARDWARE,20,76959,1539180,Bangalore,True
+1074,SafeGuard,Facilities,17,3394,57698,Delhi,True
+1075,Apex Advisory,Consulting,14,50443,706202,Delhi,True
+1076,BrightPath,Consulting,3,298741,896223,Bangalore,True
+1077,Brandly,Marketing,4,55169,220676,Bangalore,True
+1078,FixItPro,Facilities,13,6344,82472,Delhi,True
+1079,SafeGuard,Facilities,13,4351,56563,Bangalore,True
+1080,SafeGuard,Facilities,1,6478,6478,Kolkata,True
+1081,PixelWorks,Marketing,11,38473,423203,Delhi,True
+1082,Brandly,Marketing,6,51178,307068,Bangalore,False
+1083,TekNova,IT HARDWARE,10,49444,494440,Delhi,True
+1084,TekNova,IT HARDWARE,8,82277,658216,Mumbai,True
+1085,FixItPro,Facilities,19,4685,89015,Kolkata,True
+1086,FixItPro,Facilities,8,3917,31336,Mumbai,True
+1087,BitWare,IT HARDWARE,8,43053,344424,Kolkata,True
+1088,CoreTech,IT HARDWARE,8,35906,287248,Kolkata,True
+1089,PixelWorks,Marketing,20,28794,575880,Kolkata,True
+1090,PixelWorks,Marketing,17,35966,611422,Kolkata,True
+1091,FlyDeal,Travel,16,11373,181968,Delhi,True
+1092,StratEdge,Consulting,16,214298,3428768,Kolkata,True
+1093,CoreTech,IT HARDWARE,10,50735,507350,Bangalore,True
+1094,AdReach,Marketing,5,17884,89420,Delhi,True
+1095,SkyLink Travel,Travel,14,10678,149492,Kolkata,True
+1096,CleanCo,Facilities,7,8383,58681,Mumbai,True
+1097,Brandly,Marketing,16,8386,134176,Bangalore,True
+1098,FixItPro,Facilities,18,10447,188046,Delhi,True
+1099,CleanCo,Facilities,9,8640,77760,Kolkata,True
+1100,StratEdge,Consulting,13,239839,3117907,Kolkata,True
+1101,FlyDeal,Travel,18,4441,79938,Mumbai,True
+1102,CoreTech,IT HARDWARE,14,37786,529004,Delhi,True
+1103,BitWare,IT HARDWARE,13,62906,817778,Bangalore,True
+1104,BrightPath,Consulting,9,247134,2224206,Kolkata,True
+1105,Apex Advisory,Consulting,16,55081,881296,Mumbai,True
+1106,Apex Advisory,Consulting,3,254795,764385,Mumbai,True
+1107,TekNova,IT HARDWARE,7,22671,158697,Delhi,True
+1108,GoTrip,Travel,4,13240,52960,Kolkata,True
+1109,BrightPath,Consulting,6,208831,1252986,Mumbai,True
+1110,GoTrip,Travel,4,13481,53924,Bangalore,False
+1111,PixelWorks,Marketing,13,33995,441935,Delhi,True
+1112,CoreTech,IT HARDWARE,8,33356,266848,Bangalore,True
+1113,AdReach,Marketing,19,59290,1126510,Kolkata,False
+1114,Apex Advisory,Consulting,17,219749,3735733,Kolkata,True
+1115,CleanCo,Facilities,14,7434,104076,Kolkata,True
+1116,GoTrip,Travel,6,16022,96132,Bangalore,True
+1117,PixelWorks,Marketing,16,38465,615440,Bangalore,True
+1118,Apex Advisory,Consulting,3,123119,369357,Delhi,True
+1119,SafeGuard,Facilities,20,7709,154180,Kolkata,True
+1120,Apex Advisory,Consulting,16,105605,1689680,Bangalore,True
+1121,BrightPath,Consulting,20,233811,4676220,Mumbai,True
+1122,AdReach,Marketing,3,23817,71451,Kolkata,True
+1123,AdReach,Marketing,16,50329,805264,Kolkata,True
+1124,TekNova,IT HARDWARE,10,49045,490450,Delhi,True
+1125,StratEdge,Consulting,19,146736,2787984,Bangalore,True
+1126,SafeGuard,Facilities,18,6919,124542,Kolkata,True
+1127,BrightPath,Consulting,9,110434,993906,Delhi,False
+1128,Apex Advisory,Consulting,18,299266,5386788,Delhi,True
+1129,SkyLink Travel,Travel,16,8530,136480,Bangalore,True
+1130,TekNova,IT HARDWARE,10,49816,498160,Bangalore,True
+1131,CoreTech,IT HARDWARE,18,36591,658638,Mumbai,True
+1132,Brandly,Marketing,5,49803,249015,Kolkata,True
+1133,TekNova,IT HARDWARE,19,57268,1088092,Kolkata,True
+1134,Apex Advisory,Consulting,2,116185,232370,Kolkata,True
+1135,TekNova,IT HARDWARE,13,84454,1097902,Mumbai,False
+1136,SkyLink Travel,Travel,19,8978,170582,Delhi,False
+1137,CoreTech,IT HARDWARE,14,49581,694134,Kolkata,True
+1138,FixItPro,Facilities,10,11142,111420,Bangalore,True
+1139,PixelWorks,Marketing,2,47952,95904,Mumbai,True
+1140,FlyDeal,Travel,7,8335,58345,Delhi,True
+1141,SkyLink Travel,Travel,18,5229,94122,Kolkata,True
+1142,SafeGuard,Facilities,20,9199,183980,Delhi,True
+1143,StratEdge,Consulting,10,234283,2342830,Mumbai,True
+1144,GoTrip,Travel,19,14832,281808,Delhi,True
+1145,CleanCo,Facilities,18,5183,93294,Bangalore,True
+1146,SkyLink Travel,Travel,2,6718,13436,Bangalore,True
+1147,CleanCo,Facilities,15,6482,97230,Bangalore,True
+1148,PixelWorks,Marketing,16,36688,587008,Mumbai,False
+1149,SafeGuard,Facilities,11,11391,125301,Mumbai,True
+1150,FlyDeal,Travel,19,13619,258761,Bangalore,True
+1151,AdReach,Marketing,6,38834,233004,Kolkata,True
+1152,Apex Advisory,Consulting,19,164264,3121016,Kolkata,True
+1153,BitWare,IT HARDWARE,12,73523,882276,Mumbai,True
+1154,GoTrip,Travel,14,15365,215110,Kolkata,True
+1155,AdReach,Marketing,15,13771,206565,Bangalore,True
+1156,BitWare,IT HARDWARE,17,20150,342550,Kolkata,True
+1157,CleanCo,Facilities,7,9994,69958,Kolkata,True
+1158,CleanCo,Facilities,7,5875,41125,Bangalore,True
+1159,SafeGuard,Facilities,16,3489,55824,Delhi,False
+1160,GoTrip,Travel,18,4224,76032,Mumbai,True
+1161,SkyLink Travel,Travel,15,5924,88860,Delhi,True
+1162,SafeGuard,Facilities,10,9837,98370,Kolkata,True
+1163,FixItPro,Facilities,8,8983,71864,Kolkata,True
+1164,FlyDeal,Travel,17,16227,275859,Mumbai,True
+1165,BrightPath,Consulting,11,294907,3243977,Bangalore,True
+1166,BitWare,IT HARDWARE,10,84178,841780,Kolkata,True
+1167,Brandly,Marketing,12,29786,357432,Kolkata,True
+1168,FixItPro,Facilities,7,5412,37884,Delhi,True
+1169,CleanCo,Facilities,11,9249,101739,Kolkata,True
+1170,SafeGuard,Facilities,5,9615,48075,Delhi,True
+1171,PixelWorks,Marketing,11,14577,160347,Kolkata,True
+1172,CoreTech,IT HARDWARE,15,22011,330165,Kolkata,True
+1173,SkyLink Travel,Travel,16,16804,268864,Bangalore,True
+1174,PixelWorks,Marketing,13,50587,657631,Bangalore,False
+1175,Brandly,Marketing,11,49077,539847,Kolkata,True
+1176,AdReach,Marketing,20,12484,249680,Bangalore,True
+1177,FlyDeal,Travel,3,11110,33330,Mumbai,True
+1178,CleanCo,Facilities,10,1974,19740,Mumbai,False
+1179,BrightPath,Consulting,12,162901,1954812,Kolkata,False
+1180,PixelWorks,Marketing,6,19140,114840,Kolkata,True
+1181,LocalVendor10,IT Hardware,2,1386,2772,Delhi,False
+1182,LocalVendor08,IT Hardware,2,1845,3690,Mumbai,False
+1183,LocalVendor08,IT Hardware,3,1447,4341,Mumbai,False
+1184,LocalVendor08,IT Hardware,3,2025,6075,Kolkata,False
+1185,LocalVendor12,Facilities,2,1615,3230,Kolkata,False
+1186,LocalVendor08,Facilities,2,2270,4540,Bangalore,False
+1187,LocalVendor12,Facilities,3,2421,7263,Bangalore,False
+1188,LocalVendor01,Facilities,3,1000,3000,Kolkata,False
+1189,LocalVendor05,IT Hardware,1,2243,2243,Delhi,False
+1190,LocalVendor11,Facilities,2,1360,2720,Mumbai,False
+1191,LocalVendor11,IT Hardware,2,2605,5210,Mumbai,False
+1192,LocalVendor10,Facilities,1,1169,1169,Bangalore,False
+1193,LocalVendor06,IT Hardware,1,1622,1622,Delhi,False
+1194,LocalVendor09,IT Hardware,2,2974,5948,Bangalore,False
+1195,LocalVendor03,Facilities,2,2008,4016,Bangalore,False
+1196,LocalVendor02,Facilities,1,1376,1376,Delhi,False
+1197,LocalVendor11,IT Hardware,2,2298,4596,Mumbai,False
+1198,LocalVendor07,Facilities,3,1306,3918,Kolkata,False
+1199,LocalVendor06,IT Hardware,3,1873,5619,Kolkata,False
+1200,LocalVendor11,IT Hardware,1,1757,1757,Kolkata,False
+1201,LocalVendor01,IT Hardware,3,2143,6429,Delhi,False
+1202,LocalVendor11,Facilities,2,2037,4074,Kolkata,False
+1203,LocalVendor02,Facilities,1,2046,2046,Kolkata,False
+1204,LocalVendor02,Facilities,3,1355,4065,Kolkata,False
+1205,LocalVendor08,Facilities,3,2516,7548,Delhi,False
+1206,LocalVendor07,IT Hardware,2,2471,4942,Bangalore,False
+1207,LocalVendor01,IT Hardware,1,2616,2616,Kolkata,False
+1208,LocalVendor04,IT Hardware,1,2304,2304,Bangalore,False
+1209,LocalVendor01,Facilities,1,1300,1300,Kolkata,False
+1210,LocalVendor02,IT Hardware,3,887,2661,Mumbai,False
+1211,LocalVendor06,Facilities,1,1640,1640,Mumbai,False
+1212,LocalVendor09,Facilities,1,1754,1754,Bangalore,False
+1213,LocalVendor03,IT Hardware,3,811,2433,Bangalore,False
+1214,LocalVendor03,IT Hardware,3,1826,5478,Delhi,False
+1215,LocalVendor02,IT Hardware,1,1339,1339,Mumbai,False
+1216,LocalVendor06,IT Hardware,1,2126,2126,Mumbai,False
+1217,LocalVendor03,Facilities,1,2524,2524,Mumbai,False
+1218,LocalVendor12,Facilities,2,2282,4564,Mumbai,False
+1219,LocalVendor08,Facilities,3,977,2931,Bangalore,False
+1220,LocalVendor08,IT Hardware,1,1049,1049,Kolkata,False
+1221,LocalVendor07,Facilities,1,2808,2808,Kolkata,False
+1222,LocalVendor02,IT Hardware,2,1407,2814,Mumbai,False
+1223,LocalVendor03,Facilities,3,2131,6393,Kolkata,False
+1224,LocalVendor10,Facilities,2,2870,5740,Kolkata,False
+1225,LocalVendor02,IT Hardware,1,1680,1680,Kolkata,False
+1226,LocalVendor08,IT Hardware,2,2188,4376,Kolkata,False
+1227,LocalVendor07,Facilities,1,2080,2080,Kolkata,False
+1228,LocalVendor06,IT Hardware,2,1425,2850,Kolkata,False
+1229,LocalVendor02,Facilities,1,1181,1181,Kolkata,False
+1230,LocalVendor02,IT Hardware,2,1332,2664,Mumbai,False
+1231,LocalVendor10,IT Hardware,3,2150,6450,Mumbai,False
+1232,LocalVendor07,Facilities,3,2532,7596,Mumbai,False
+1233,LocalVendor05,IT Hardware,2,1224,2448,Delhi,False
+1234,LocalVendor03,IT Hardware,1,1243,1243,Bangalore,False
+1235,LocalVendor09,Facilities,2,1726,3452,Kolkata,False
+1236,LocalVendor09,IT Hardware,3,907,2721,Bangalore,False
+1237,LocalVendor01,Facilities,3,2065,6195,Bangalore,False
+1238,LocalVendor06,Facilities,1,2441,2441,Mumbai,False
+1239,LocalVendor03,IT Hardware,1,1175,1175,Delhi,False
+1240,LocalVendor07,Facilities,2,1444,2888,Bangalore,False
