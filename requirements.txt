@@ -4,4 +4,4 @@ langchain-google-genai
 pandas
 pydantic
 python-dotenv
-scikit-learn
+

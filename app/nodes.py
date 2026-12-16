@@ -3,11 +3,11 @@ import json
 import re
 from pathlib import Path
 
-from langchain_ollama import ChatOllama
+from langchain_ollama import ChatOllama,OllamaEmbeddings
+import numpy as np
 
-
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
+# from sklearn.feature_extraction.text import TfidfVectorizer
+# from sklearn.metrics.pairwise import cosine_similarity
 
 from app.state import Agentstate,Brief
 from app.tools import (load_spend,
@@ -41,7 +41,6 @@ POLICY_INTENT_PATTERNS = (
     "how much can",
 )
 
-_policy_index: tuple[list[dict],TfidfVectorizer,object] | None = None #TF-IDF index
 
 def planner_node(state:Agentstate) -> dict:
     # route the question either to policy or analytics using keywords
@@ -84,28 +83,56 @@ def analytics_node(state: Agentstate) -> dict:
 def _load_policy_chunks() -> list[dict[str,str]]:
     text = Path(POLICY_PATH).read_text(encoding="utf-8")
     blocks: list[dict[str,str]] = []
-    for raw in text.split("\n##"):
+    for raw in text.split("\n##")[1:]:
         block = raw.strip()
         if not block: continue
         title = block.splitlines()[0].lstrip("# ").strip()
         blocks.append({"title":title,'text':block})
     return blocks 
 
+_embeddings = OllamaEmbeddings(model="nomic-embed-text")
+_policy_index: tuple[list[dict],list[list[float]]] | None=None
+# _policy_index: tuple[list[dict],TfidfVectorizer,object] | None = None #TF-IDF index
+
+
 def _build_policy_index():
     global _policy_index
     if _policy_index is None:
         chunks = _load_policy_chunks()
-        vectorizer =TfidfVectorizer(stop_words="english",ngram_range=(1,2),lowercase=True)
-        matrix = vectorizer.fit_transform([c["text"] for c in chunks])
-        _policy_index = (chunks,vectorizer,matrix)
+        # vectorizer =TfidfVectorizer(stop_words="english",ngram_range=(1,2),lowercase=True)
+        # matrix = vectorizer.fit_transform([c["text"] for c in chunks])
+        # _policy_index = (chunks,vectorizer,matrix)
+
+        matrix = _embeddings.embed_documents([c["text"] for c in chunks])
+        _policy_index = (chunks,matrix)
     return _policy_index
 
-def _retrieve(question:str,k:int = 2) -> list[dict[str,str]]:
-    chunks,vectorizer,matrix = _build_policy_index()
-    q_vec = vectorizer.transform([question]) # convert question into vector
-    scores = cosine_similarity(q_vec,matrix).flatten() #find cosine similarity and take its scalar product  
+
+
+def _cosine_scores(query_vec:list[float],matrix:list[list[float]]) -> np.ndarray:
+    # gives the cosine similiarity score between one query vector and every row in matrix
+    # converting list into np array for keeping things in memory
+    q = np.asarray(query_vec,dtype=float)
+    m = np.asarray(matrix,dtype=float)
+
+    #normalising
+    q_norms = np.linalg.norm(q) or 1.0
+    m_norms = np.linalg.norm(m,axis=1)
+    m_norms[m_norms==0] = 1.0
+    return  (m@q)/(m_norms*q_norms)
+
+def _retrieve(question:str,k:int = 2,min_score:float = 0.72) -> list[dict[str,str]]:
+    # chunks,vectorizer,matrix = _build_policy_index()
+    chunks,matrix = _build_policy_index()
+    
+    # q_vec = vectorizer.transform([question]) # convert question into vector
+    q_vec = _embeddings.embed_query(question)
+   
+    # scores = cosine_similarity(q_vec,matrix).flatten() #find cosine similarity and take its scalar product  
+    scores = _cosine_scores(q_vec,matrix)
     top_idx = scores.argsort()[::-1][:k]
-    return [chunks[i] for i in top_idx if scores[i] > 0]
+    return [chunks[i] for i in top_idx if scores[i] >= min_score]
+
 
 def policy_node(state:Agentstate) -> dict:
     try:

@@ -14,7 +14,7 @@ for q in questions:
 
 print("\n--- analytics_node ---")
 res = analytics_node({"question": "Show the top suppliers"})
-ar = res["analytics_result"]
+ar = res["analytics_results"]
 print("keys:", list(ar.keys()))
 print("top3 concentration:", ar["spend_by_supplier"]["top3_concentration_pct"])
 print("tail suppliers:", ar["tail_spend"]["tail_supplier_count"])
